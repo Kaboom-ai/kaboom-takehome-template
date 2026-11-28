@@ -1,16 +1,16 @@
-# Kaboom AI take-home: <problem ID and title>
+# Kaboom AI take-home: [problem ID and title]
 
-**Name:**
-**College and roll number:**
-**Problem:** <for example, 2.1 Order form terms extraction and account linking>
+- **Name:**
+- **College and roll number:**
+- **Problem:** [for example, 2.1 Order form terms extraction and account linking]
 
 ## Demo video
 
-<link to your 2 to 3 minute screen recording with your voice>
+[Link to your 2 to 3 minute screen recording with your voice]
 
 ## Setup
 
-<steps to run this from a fresh clone>
+[Steps to run this from a fresh clone]
 
 ## How to run the demo
 
@@ -18,7 +18,7 @@
 
 ## Architecture
 
-<a few lines>
+[A few lines]
 
 ## Assumptions
 
@@ -26,10 +26,10 @@
 
 ## Synthetic data
 
-<what is in data/ and how you generated it>
+[What is in data/ and how you generated it]
 
 ## AI usage notes
 
-<which tools you used and for what, plus one example of where the AI was wrong and how you caught it>
+[Which tools you used and for what, plus one example of where the AI was wrong and how you caught it]
 
 ## Known limitations and what you would build next
